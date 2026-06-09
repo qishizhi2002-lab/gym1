@@ -1,0 +1,39 @@
+<view class="page">
+  <view class="section">
+    <view class="title">{{copy.title}}</view>
+    <view class="subtitle">{{copy.subtitle}}</view>
+  </view>
+
+  <view class="coach-filter">
+    <view>{{copy.specialty}}</view>
+    <view>{{copy.scoreFirst}}</view>
+    <view class="active">{{copy.available}}</view>
+  </view>
+
+  <view wx:if="{{loading}}" class="panel state-panel">{{copy.loading}}</view>
+  <view wx:elif="{{error}}" class="panel state-panel">{{error}}</view>
+
+  <view wx:else class="coach-list">
+    <view wx:if="{{coaches.length}}">
+      <view wx:for="{{coaches}}" wx:key="id" class="coach-card">
+        <image wx:if="{{item.avatar}}" class="coach-avatar" src="{{item.avatar}}" mode="aspectFill"></image>
+        <view wx:else class="coach-avatar {{item.avatarTheme}}">{{item.nameInitial}}</view>
+        <view class="coach-content">
+          <view class="coach-top">
+            <view>
+              <view class="coach-name">{{item.name}}</view>
+              <view class="coach-meta">{{item.specialtyText}}</view>
+            </view>
+            <view class="primary-button" catchtap="goBooking" data-id="{{item.id}}">{{copy.book}}</view>
+          </view>
+          <view class="coach-bottom">
+            <view class="score-pill">{{copy.score}} {{item.scoreText}}</view>
+            <view class="schedule-text">{{item.availableText}}</view>
+          </view>
+          <view class="coach-desc">{{item.experience || copy.defaultExperience}}</view>
+        </view>
+      </view>
+    </view>
+    <view wx:else class="panel state-panel">{{copy.empty}}</view>
+  </view>
+</view>

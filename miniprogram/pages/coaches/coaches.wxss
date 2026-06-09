@@ -1,0 +1,104 @@
+.coach-filter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28rpx;
+  padding: 24rpx 32rpx;
+  border: 1rpx solid #e5e7eb;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #334155;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.coach-filter .active {
+  color: #0f766e;
+}
+
+.coach-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.coach-card {
+  display: flex;
+  margin-bottom: 20rpx;
+  padding: 28rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+}
+
+.coach-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 132rpx;
+  height: 132rpx;
+  margin-right: 28rpx;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 800;
+}
+
+.avatar-0 { background: #7c3aed; }
+.avatar-1 { background: #2563eb; }
+.avatar-2 { background: #f59e0b; }
+.avatar-3 { background: #22c55e; }
+
+.coach-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.coach-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 18rpx;
+}
+
+.coach-name {
+  color: #17202a;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.coach-meta {
+  margin-top: 10rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.coach-bottom {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-top: 20rpx;
+}
+
+.score-pill {
+  padding: 8rpx 16rpx;
+  border-radius: 16rpx;
+  background: #fff4d8;
+  color: #f59e0b;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+
+.schedule-text {
+  color: #0f766e;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.coach-desc {
+  margin-top: 14rpx;
+  color: #94a3b8;
+  font-size: 23rpx;
+  line-height: 1.5;
+}

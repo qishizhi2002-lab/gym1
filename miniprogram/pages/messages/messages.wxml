@@ -1,0 +1,12 @@
+<view class="page">
+  <view class="section">
+    <view class="title">消息中心</view>
+    <view class="subtitle">站内消息和微信订阅消息记录将在后续模块接入。</view>
+  </view>
+
+  <view class="panel">
+    <view class="placeholder-list">
+      <view wx:for="{{notices}}" wx:key="*this" class="placeholder-item">{{item}}</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,169 @@
+.user-card {
+  display: flex;
+  align-items: center;
+  min-height: 152rpx;
+  margin-bottom: 28rpx;
+  padding: 28rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 96rpx;
+  height: 96rpx;
+  margin-right: 24rpx;
+  border-radius: 50%;
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 800;
+}
+
+.user-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-name {
+  color: #17202a;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.profile-meta {
+  margin-top: 10rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.edit-button {
+  flex: 0 0 auto;
+  width: 112rpx;
+  min-height: 56rpx;
+  margin: 0;
+  border-radius: 16rpx;
+  background: #ddf8f3;
+  color: #0f766e;
+  font-size: 24rpx;
+  font-weight: 800;
+  line-height: 56rpx;
+}
+
+.edit-button::after {
+  border: 0;
+}
+
+.member-hero {
+  margin-bottom: 36rpx;
+  padding: 36rpx;
+  border-radius: 16rpx;
+  background: #334155;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.member-name {
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.member-meta {
+  margin-top: 18rpx;
+  color: #cbd5e1;
+  font-size: 25rpx;
+}
+
+.member-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 34rpx;
+}
+
+.member-label {
+  color: #cbd5e1;
+  font-size: 24rpx;
+}
+
+.member-count {
+  margin-top: 4rpx;
+  font-size: 54rpx;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.renew-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96rpx;
+  height: 60rpx;
+  border-radius: 16rpx;
+  background: #f59e0b;
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18rpx;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  min-height: 112rpx;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.service-icon {
+  flex: 0 0 auto;
+  width: 60rpx;
+  height: 60rpx;
+  margin-right: 22rpx;
+  border-radius: 16rpx;
+}
+
+.service-icon.teal { background: #0f766e; }
+.service-icon.amber { background: #f59e0b; }
+.service-icon.blue { background: #2563eb; }
+.service-icon.green { background: #22c55e; }
+
+.service-label {
+  color: #17202a;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+
+.booking-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+}
+
+.booking-title {
+  color: #17202a;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.booking-meta {
+  margin-top: 10rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}

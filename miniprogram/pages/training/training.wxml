@@ -1,0 +1,12 @@
+<view class="page">
+  <view class="section">
+    <view class="title">健身记录</view>
+    <view class="subtitle">训练数据、体重、卡路里和照片记录将在后续模块实现。</view>
+  </view>
+
+  <view class="panel">
+    <view class="placeholder-list">
+      <view wx:for="{{metrics}}" wx:key="*this" class="placeholder-item">{{item}}</view>
+    </view>
+  </view>
+</view>

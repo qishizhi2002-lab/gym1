@@ -1,0 +1,131 @@
+.filter-row {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 28rpx;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.filter-item {
+  flex: 0 0 auto;
+  min-width: 84rpx;
+  padding: 14rpx 24rpx;
+  border: 1rpx solid #e5e7eb;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #4b5563;
+  font-size: 26rpx;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.filter-item.active {
+  border-color: #0f766e;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.course-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.course-card {
+  display: flex;
+  margin-bottom: 20rpx;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.06);
+}
+
+.course-cover {
+  flex: 0 0 auto;
+  width: 132rpx;
+  height: 132rpx;
+  margin-right: 24rpx;
+  border-radius: 16rpx;
+}
+
+.cover-0 { background: #f59e0b; }
+.cover-1 { background: #7c3aed; }
+.cover-2 { background: #2563eb; }
+.cover-3 { background: #22c55e; }
+
+.course-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.course-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin-bottom: 10rpx;
+}
+
+.course-title {
+  flex: 1;
+  color: #17202a;
+  font-size: 32rpx;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.status-tag {
+  flex: 0 0 auto;
+  padding: 8rpx 16rpx;
+  border-radius: 16rpx;
+  background: #e7f8ee;
+  color: #16a34a;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+
+.status-tag.waiting {
+  background: #fff4d8;
+  color: #f59e0b;
+}
+
+.course-meta {
+  margin-bottom: 10rpx;
+  color: #6b7280;
+  font-size: 26rpx;
+}
+
+.course-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14rpx;
+}
+
+.course-count {
+  color: #374151;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.course-store {
+  margin-top: 6rpx;
+  color: #94a3b8;
+  font-size: 22rpx;
+}
+
+.book-button {
+  width: 112rpx;
+  min-height: 56rpx;
+  margin: 0;
+  border-radius: 16rpx;
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 700;
+  line-height: 56rpx;
+}
+
+.book-button::after {
+  border: 0;
+}

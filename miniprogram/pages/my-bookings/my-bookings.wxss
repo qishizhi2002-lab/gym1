@@ -1,0 +1,139 @@
+.filter-row {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 28rpx;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.filter-item {
+  flex: 0 0 auto;
+  min-width: 128rpx;
+  padding: 14rpx 22rpx;
+  border: 1rpx solid #e5e7eb;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #4b5563;
+  font-size: 26rpx;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.filter-item.active {
+  border-color: #0f766e;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.booking-card {
+  display: flex;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.06);
+}
+
+.booking-cover {
+  flex: 0 0 auto;
+  width: 112rpx;
+  height: 112rpx;
+  margin-right: 22rpx;
+  border-radius: 16rpx;
+}
+
+.cover-0 { background: #0f766e; }
+.cover-1 { background: #f59e0b; }
+.cover-2 { background: #2563eb; }
+.cover-3 { background: #7c3aed; }
+
+.booking-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.booking-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin-bottom: 10rpx;
+}
+
+.booking-title {
+  flex: 1;
+  color: #17202a;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.status-tag {
+  flex: 0 0 auto;
+  padding: 8rpx 14rpx;
+  border-radius: 16rpx;
+  background: #e7f8ee;
+  color: #16a34a;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+
+.status-2 {
+  background: #fff4d8;
+  color: #f59e0b;
+}
+
+.status-3 {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.status-4,
+.status-6 {
+  background: #e0f2fe;
+  color: #2563eb;
+}
+
+.booking-meta {
+  margin-bottom: 8rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.booking-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12rpx;
+  min-height: 56rpx;
+}
+
+.queue-text {
+  color: #f59e0b;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.cancel-button {
+  width: 148rpx;
+  min-height: 56rpx;
+  margin: 0;
+  border-radius: 16rpx;
+  background: #fee2e2;
+  color: #dc2626;
+  font-size: 24rpx;
+  font-weight: 700;
+  line-height: 56rpx;
+}
+
+.cancel-button[disabled] {
+  background: #f1f5f9;
+  color: #94a3b8;
+}
+
+.cancel-button::after {
+  border: 0;
+}

@@ -1,0 +1,68 @@
+<view class="page booking-page">
+  <view wx:if="{{loading}}" class="panel state-panel">{{copy.loading}}</view>
+  <view wx:elif="{{error}}" class="panel state-panel">{{error}}</view>
+
+  <block wx:else>
+    <view class="panel coach-panel">
+      <view class="section-head">
+        <view class="section-title">{{copy.coachInfo}}</view>
+      </view>
+      <view class="coach-summary">
+        <image wx:if="{{coach.avatar}}" class="coach-avatar-large" src="{{coach.avatar}}" mode="aspectFill"></image>
+        <view wx:else class="coach-avatar-large">{{coach.nameInitial}}</view>
+        <view class="coach-main">
+          <view class="coach-name">{{coach.name}}</view>
+          <view class="coach-intro">{{coach.introText}}</view>
+        </view>
+      </view>
+      <view class="coach-stats">
+        <view class="stat-item">
+          <view class="stat-label">{{copy.score}}</view>
+          <view class="stat-value">{{coach.scoreText}}</view>
+        </view>
+        <view class="stat-item">
+          <view class="stat-label">{{copy.specialty}}</view>
+          <view class="stat-value">{{coach.specialtyText}}</view>
+        </view>
+        <view class="stat-item">
+          <view class="stat-label">{{copy.level}}</view>
+          <view class="stat-value">{{coach.levelText}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="panel time-panel">
+      <view class="section-head">
+        <view class="section-title">{{copy.chooseTime}}</view>
+      </view>
+      <view wx:if="{{schedules.length}}" class="schedule-list">
+        <view
+          wx:for="{{schedules}}"
+          wx:key="id"
+          class="schedule-card {{item.selected ? 'selected' : ''}} {{item.disabled ? 'disabled' : ''}}"
+          data-id="{{item.id}}"
+          bindtap="selectSchedule"
+        >
+          <view>
+            <view class="schedule-time">{{item.timeText}}</view>
+            <view class="schedule-store">{{item.storeName}}</view>
+          </view>
+          <view class="schedule-status">{{item.statusText}}</view>
+        </view>
+      </view>
+      <view wx:else class="schedule-empty">
+        <view class="empty-icon">
+          <view class="empty-icon-line"></view>
+        </view>
+        <view class="empty-title">{{copy.emptySchedules}}</view>
+        <view class="empty-desc">{{copy.emptyScheduleDesc}}</view>
+        <view class="empty-actions">
+          <button class="empty-button primary" loading="{{loading}}" bindtap="refreshSchedules">{{copy.refreshSchedules}}</button>
+          <button class="empty-button secondary" bindtap="viewOtherCoaches">{{copy.viewOtherCoaches}}</button>
+        </view>
+      </view>
+    </view>
+
+    <button wx:if="{{schedules.length}}" class="confirm-button {{selectedScheduleId ? '' : 'inactive'}}" loading="{{booking}}" bindtap="confirmBooking">{{copy.confirm}}</button>
+  </block>
+</view>

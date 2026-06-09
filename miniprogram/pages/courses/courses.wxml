@@ -1,0 +1,47 @@
+<view class="page">
+  <view class="section">
+    <view class="title">{{copy.title}}</view>
+    <view class="subtitle">{{copy.subtitle}}</view>
+  </view>
+
+  <view class="filter-row">
+    <view
+      wx:for="{{filters}}"
+      wx:key="value"
+      class="filter-item {{selectedType == item.value ? 'active' : ''}}"
+      data-value="{{item.value}}"
+      bindtap="selectType"
+    >
+      {{item.label}}
+    </view>
+  </view>
+
+  <view wx:if="{{loading}}" class="panel state-panel">{{copy.loading}}</view>
+  <view wx:elif="{{error}}" class="panel state-panel">{{error}}</view>
+
+  <view wx:else class="course-list">
+    <view wx:if="{{courses.length}}">
+      <view wx:for="{{courses}}" wx:key="sessionId" class="course-card">
+        <view class="course-cover {{item.coverTheme}}"></view>
+        <view class="course-body">
+          <view class="course-top">
+            <view class="course-title">{{item.title}}</view>
+            <view class="status-tag {{item.isFull ? 'waiting' : ''}}">{{item.statusText}}</view>
+          </view>
+          <view class="course-meta">{{item.courseTypeName || copy.defaultType}} / {{item.coachName || copy.defaultCoach}}</view>
+          <view class="course-meta">{{item.startTime || copy.defaultTime}}</view>
+          <view class="course-footer">
+            <view>
+              <view class="course-count">{{item.bookedCount}} / {{item.maxPeople}} {{copy.people}}</view>
+              <view class="course-store">{{item.storeName || copy.defaultStore}}</view>
+            </view>
+            <button class="book-button" size="mini" disabled="{{item.isStarted}}" data-id="{{item.sessionId}}" bindtap="bookCourse">
+              {{item.isStarted ? copy.started : (item.isFull ? copy.waiting : copy.book)}}
+            </button>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view wx:else class="panel state-panel">{{copy.empty}}</view>
+  </view>
+</view>

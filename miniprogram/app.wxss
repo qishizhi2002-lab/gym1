@@ -1,0 +1,112 @@
+page {
+  min-height: 100vh;
+  color: #17202a;
+  background: #f4f7fb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32rpx 32rpx 40rpx;
+  box-sizing: border-box;
+}
+
+.section {
+  margin-bottom: 28rpx;
+}
+
+.title {
+  margin-bottom: 10rpx;
+  color: #17202a;
+  font-size: 40rpx;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.panel {
+  padding: 28rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.06);
+}
+
+.placeholder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.placeholder-item {
+  padding: 24rpx;
+  border-radius: 12rpx;
+  background: #eef2f7;
+  color: #374151;
+  font-size: 28rpx;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  color: #17202a;
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.section-link {
+  color: #0f766e;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.muted-text {
+  color: #6b7280;
+}
+
+.state-panel {
+  color: #6b7280;
+  font-size: 28rpx;
+  text-align: center;
+}
+
+.empty-text {
+  color: #9ca3af;
+  font-size: 26rpx;
+}
+
+.primary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56rpx;
+  padding: 0 24rpx;
+  border-radius: 16rpx;
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 700;
+  line-height: 56rpx;
+}
+
+.soft-tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44rpx;
+  padding: 0 18rpx;
+  border-radius: 16rpx;
+  background: #e7f8ee;
+  color: #16a34a;
+  font-size: 22rpx;
+  font-weight: 700;
+}

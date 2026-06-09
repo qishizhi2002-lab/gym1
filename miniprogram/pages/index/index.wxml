@@ -1,0 +1,93 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="panel state-panel">{{copy.loading}}</view>
+  <view wx:elif="{{error}}" class="panel state-panel">{{error}}</view>
+
+  <view wx:else>
+    <view class="hero-card">
+      <view class="hero-copy">
+        <view class="hero-title">{{mainBanner.title || copy.heroTitle}}</view>
+        <view class="hero-subtitle">{{mainBanner.summary || copy.heroSubtitle}}</view>
+        <view class="hero-button">{{copy.heroAction}}</view>
+      </view>
+      <view class="hero-visual">
+        <view class="hero-circle hero-circle-large"></view>
+        <view class="hero-circle hero-circle-small"></view>
+      </view>
+    </view>
+
+    <view class="search-box">
+      <view class="search-icon"></view>
+      <view class="search-placeholder">{{copy.search}}</view>
+    </view>
+
+    <view class="quick-grid">
+      <view wx:for="{{quickActions}}" wx:key="label" class="quick-item">
+        <view class="quick-icon {{item.theme}}"></view>
+        <view class="quick-label">{{item.label}}</view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="section-head">
+        <view class="section-title">{{copy.hotCourses}}</view>
+        <view class="section-link">{{copy.all}}</view>
+      </view>
+      <view wx:if="{{hotCourses.length}}" class="home-list">
+        <view wx:for="{{hotCourses}}" wx:key="sessionId" class="home-course-card">
+          <view class="course-cover {{item.coverTheme}}"></view>
+          <view class="course-info">
+            <view class="item-title">{{item.title}}</view>
+            <view class="item-meta">{{item.coachName || copy.defaultCoach}} · {{item.startTimeText || copy.defaultTime}}</view>
+            <view class="item-meta">{{item.storeName || copy.defaultStore}}</view>
+          </view>
+          <view class="soft-tag">{{item.remainText || copy.defaultRemain}}</view>
+        </view>
+      </view>
+      <view wx:else class="panel empty-text">{{copy.emptyCourses}}</view>
+    </view>
+
+    <view class="section">
+      <view class="section-head">
+        <view class="section-title">{{copy.coaches}}</view>
+        <view class="section-link">{{copy.all}}</view>
+      </view>
+      <scroll-view scroll-x class="coach-scroll">
+        <view class="coach-row">
+          <view wx:for="{{recommendedCoaches}}" wx:key="id" class="coach-mini-card">
+            <image wx:if="{{item.avatar}}" class="coach-avatar" src="{{item.avatar}}" mode="aspectFill"></image>
+            <view wx:else class="coach-avatar {{item.avatarTheme}}">{{item.nameInitial}}</view>
+            <view class="coach-name">{{item.name}}</view>
+            <view class="coach-skill">{{item.specialtyText}}</view>
+          </view>
+        </view>
+      </scroll-view>
+      <view wx:if="{{!recommendedCoaches.length}}" class="panel empty-text">{{copy.emptyCoaches}}</view>
+    </view>
+
+    <view class="section panel">
+      <view class="section-head">
+        <view class="section-title">{{copy.activities}}</view>
+      </view>
+      <view wx:if="{{latestActivities.length}}" class="placeholder-list">
+        <view wx:for="{{latestActivities}}" wx:key="id" class="placeholder-item">
+          <text>{{item.title}}</text>
+          <text class="item-meta">{{item.summaryText}}</text>
+        </view>
+      </view>
+      <view wx:else class="empty-text">{{copy.emptyActivities}}</view>
+    </view>
+
+    <view class="section panel">
+      <view class="section-head">
+        <view class="section-title">{{copy.stores}}</view>
+      </view>
+      <view wx:if="{{stores.length}}" class="placeholder-list">
+        <view wx:for="{{stores}}" wx:key="id" class="placeholder-item">
+          <text>{{item.storeName}}</text>
+          <text class="item-meta">{{item.addressText}}</text>
+        </view>
+      </view>
+      <view wx:else class="empty-text">{{copy.emptyStores}}</view>
+    </view>
+  </view>
+</view>

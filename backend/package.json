@@ -1,0 +1,31 @@
+{
+  "name": "gym-mini-program-backend",
+  "version": "1.0.0",
+  "description": "Native Node.js backend for the gym mini program.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "check": "node --check src/server.js",
+    "hash-password": "node scripts/hash-password.js"
+  },
+  "keywords": [
+    "nodejs",
+    "gym",
+    "mini-program"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5",
+    "pino": "^9.5.0",
+    "redis": "^4.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

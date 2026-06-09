@@ -1,0 +1,62 @@
+<view class="page">
+  <view class="section">
+    <view class="title">{{copy.title}}</view>
+    <view class="subtitle">{{copy.subtitle}}</view>
+  </view>
+
+  <view class="user-card">
+    <block wx:if="{{isLoggedIn}}">
+      <view class="avatar">{{userInitial}}</view>
+      <view class="user-main">
+        <view class="profile-name">{{user.nickname || copy.defaultName}}</view>
+        <view class="profile-meta">{{copy.phone}} {{user.phone || copy.unbound}}</view>
+      </view>
+      <button class="edit-button" bindtap="updateDemoProfile">{{copy.edit}}</button>
+    </block>
+    <block wx:else>
+      <view class="avatar">{{copy.logoutInitial}}</view>
+      <view class="user-main">
+        <view class="profile-name">{{copy.logoutName}}</view>
+        <view class="profile-meta">{{copy.subtitle}}</view>
+      </view>
+      <button class="edit-button" loading="{{loading}}" bindtap="login">{{copy.login}}</button>
+    </block>
+  </view>
+
+  <view class="member-hero">
+    <view class="member-name">{{primaryCard.cardName || copy.defaultCard}}</view>
+    <view class="member-meta">{{copy.expireAt}} {{primaryCard.expireTime || '-'}}</view>
+    <view class="member-row">
+      <view>
+        <view class="member-label">{{copy.remainCount}}</view>
+        <view class="member-count">{{primaryCard.remainCount || 0}}</view>
+      </view>
+      <view class="renew-button">{{copy.renew}}</view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <view class="section-title">{{copy.services}}</view>
+    </view>
+    <view class="service-grid">
+      <view wx:for="{{serviceActions}}" wx:key="label" class="service-item" data-url="{{item.url}}" bindtap="openService">
+        <view class="service-icon {{item.theme}}"></view>
+        <view class="service-label">{{item.label}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <view class="section-title">{{copy.recentBooking}}</view>
+    </view>
+    <view class="booking-card">
+      <view>
+        <view class="booking-title">{{copy.demoCourse}}</view>
+        <view class="booking-meta">{{copy.demoCourseTime}}</view>
+      </view>
+      <view class="primary-button">{{copy.checkin}}</view>
+    </view>
+  </view>
+</view>

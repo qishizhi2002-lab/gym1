@@ -1,0 +1,4 @@
+.npm-cache/
+backend/uploads/
+admin-web/dist/
+admin-web/node_modules/
